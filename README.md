@@ -6,7 +6,7 @@ Companies sign up, start a free trial and pay monthly or yearly. Each company ge
 
 ![Demo preview](screenshots/demo-preview.gif)
 
-https://github.com/user-attachments/assets/cb10b874-8ae0-4a3b-b106-e305d386b3eb
+https://github.com/user-attachments/assets/c12bb924-6ef2-4554-883b-323a37bdf27f
 
 > 🚧 **Status:** in active development. The source code is private.
 > 💬 Interested in a live demo, or want to give feedback? Message me on LinkedIn (Rashmi Rathnayaka) or open an issue in this repository.
