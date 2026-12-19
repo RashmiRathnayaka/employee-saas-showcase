@@ -27,19 +27,7 @@ Companies sign up, start a free trial and pay monthly or yearly. Each company ge
 
 ## Screenshots
 
-**Employee checks in on the phone → HR sees it on the web**
-![Attendance sync](screenshots/01-attendance-sync.png)
-
-**Leave request on mobile → approval on the web → push notification**
-![Leave approval](screenshots/02-leave-approval.png)
-
-**Site visits with GPS**
-![Site visits](screenshots/03-site-visits.png)
-
-**Super Admin: companies, plans and payments** *(sample data)*
-![Super Admin](screenshots/04-super-admin.png)
-
-![Features](screenshots/05-features.png)
+📸 Real screenshots of the finished UI are coming soon.
 
 ## Engineering highlights
 
