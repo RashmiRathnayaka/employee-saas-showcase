@@ -45,6 +45,8 @@ TypeScript · React + Vite · Expo (React Native) · Node.js + Express · Prisma
 
 ## How the complete system works
 
+> 🗺️ This diagram shows the full planned system. Some modules (payroll, social hub, tasks, reports, sales website) are still in development.
+
 ```mermaid
 flowchart TB
     %% ===== 1. Buying =====
