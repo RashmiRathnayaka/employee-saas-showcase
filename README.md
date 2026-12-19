@@ -25,10 +25,6 @@ https://github.com/user-attachments/assets/c12bb924-6ef2-4554-883b-323a37bdf27f
 | 👥 **Roles** | Super Admin, Company Admin, HR, Manager and Employee. |
 | 💳 **Subscriptions** | Plans, free trials and automatic monthly / yearly renewals through PayHere, with a Super Admin dashboard. |
 
-## Screenshots
-
-📸 Real screenshots of the finished UI are coming soon.
-
 ## Engineering highlights
 
 - **Multi-tenant by design:** every request can only see its own company's data.
