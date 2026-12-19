@@ -180,11 +180,6 @@ flowchart TB
    and clears old GPS data.
 6. **People are told** through in-app notifications, phone push and email.
 
-
-## Stack
-
-```
-
 ---
 
 **Built by [Rashmi Rathnayaka](https://github.com/RashmiRathnayaka)** · Full Stack Developer
