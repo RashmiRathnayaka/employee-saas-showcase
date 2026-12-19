@@ -6,7 +6,7 @@ Companies sign up, start a free trial and pay monthly or yearly. Each company ge
 
 ![Demo preview](screenshots/demo-preview.gif)
 
-▶️ **[Watch the full demo video (53 s)](employee-saas-demo.mp4)**
+https://github.com/user-attachments/assets/cb10b874-8ae0-4a3b-b106-e305d386b3eb
 
 > 🚧 **Status:** in active development. The source code is private.
 > 💬 Interested in a live demo, or want to give feedback? Message me on LinkedIn (Rashmi Rathnayaka) or open an issue in this repository.
